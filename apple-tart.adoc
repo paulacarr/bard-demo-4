@@ -11,7 +11,7 @@ image::images/apple-tart.jpg[Apple tart on a wire rack — add image and alt tex
 * Total: *approx 1.5–2.5 hours*
 * Serves: *6–8*
 
-This recipe makes one 23 cm apple tart. It uses a shortcrust pastry with sliced apples and cinnamon. Allow about *10–15 minutes* to make the pastry, *30–60 minutes* chilling, and *35–45 minutes* for baking (plus cooling time).
+A cosy, much-loved family tart that often turns up at Irish teatimes, best served warm with a pour of custard or a spoonful of cream. Be sure to work with properly cold butter — and you can even chill the flour — to get a beautifully crumbly shortcrust. Don’t forget to prick the base before baking so steam can escape; that little step keeps the pastry crisp and prevents a soggy bottom.
 
 == Ingredients
 
@@ -93,7 +93,7 @@ If you add photos to the repository, update the image file and replace the alt t
 
 Option A — Blind‑bake:
 
-.. 1. Prick the base several times with a fork, line with baking paper and baking beans, and blind‑bake at *190°C (375°F)* for 12–15 minutes. Remove the beans and paper and bake 4–5 minutes more until the base is just pale-golden.
+.. 1. Prick the base several times with a fork, line with baking paper and baking beans, and blind‑bake at *190°C (375°F)* for 12–15 minutes. Remove the beans and paper and bake 4–5 minutes more.
 
 Option B — Absorbent layer (no blind‑bake):
 
@@ -118,7 +118,7 @@ Option B — Absorbent layer (no blind‑bake):
 
 == Storing the Tart
 
-The tart can be kept at room temperature on the day it is made. Cover leftovers and refrigerate them if they will not be eaten within a day. Bring the tart to room temperature before serving if it has been refrigerated.
+The tart can be kept at room temperature on the day it is made. Cover leftovers and refrigerate them if they will not be eaten within a day. Bring the tart to room temperature before serving if it has been chilled.
 
 == Tips & Notes
 
